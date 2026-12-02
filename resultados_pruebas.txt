@@ -1,0 +1,115 @@
+=== DATOS DEL GRAFO ===
+Estaciones: 38
+Nodos (estación, línea): 41
+Aristas dirigidas de viaje: 76   de transbordo: 6
+Velocidad máxima en línea recta usada en h: 77.80 km/h
+  (tramo más rápido: Regina|L2 -> General Anaya|L2, 1.297 km en 1 min)
+
+=== 1) CONSISTENCIA DE LAS HEURÍSTICAS: h(n) <= c(n,m) + h(m) en cada arista ===
+[h=recta, 08:00] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta, 12:00] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta, movilidad reducida] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta, transbordo 1 min] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta_transbordo, 08:00] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta_transbordo, 12:00] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta_transbordo, movilidad reducida] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+[h=recta_transbordo, transbordo 1 min] comprobaciones: 3116, fallos: 0, margen mínimo: 0.0000 min
+
+=== 2) A* PROPIO vs DIJKSTRA DE NETWORKX (todas las parejas) ===
+[08:00] parejas probadas: 1406, diferencias: 0
+[12:00] parejas probadas: 1406, diferencias: 0
+[18:00, movilidad reducida] parejas probadas: 1406, diferencias: 0
+[23:00, transbordo 6 min] parejas probadas: 1406, diferencias: 0
+[08:00, h solo línea recta] parejas probadas: 1406, diferencias: 0
+[08:00, Cuauhtémoc cerrada] parejas probadas: 1332, diferencias: 0
+
+=== 3) NODOS EXPANDIDOS SEGÚN LA HEURÍSTICA (media sobre las 1406 parejas) ===
+[08:00] h = ninguna           media de nodos expandidos:  21.58 (reducción respecto a h = 0:   0.0 %)
+[08:00] h = recta             media de nodos expandidos:  18.11 (reducción respecto a h = 0:  16.1 %)
+[08:00] h = recta_transbordo  media de nodos expandidos:  14.18 (reducción respecto a h = 0:  34.3 %)
+[12:00] h = ninguna           media de nodos expandidos:  21.59 (reducción respecto a h = 0:   0.0 %)
+[12:00] h = recta             media de nodos expandidos:  18.33 (reducción respecto a h = 0:  15.1 %)
+[12:00] h = recta_transbordo  media de nodos expandidos:  13.64 (reducción respecto a h = 0:  36.8 %)
+
+=== 4) EJEMPLOS DE RUTAS (salida 08:00 salvo que se indique) ===
+
+Talleres -> Hospital Metropolitano
+   - Espera media del tren de la Línea 1 en Talleres [5.0 min]
+   - Línea 1: Talleres → Félix U. Gómez (13 estaciones) [26.0 min]
+   - Transbordo en Félix U. Gómez: de la Línea 1 a la Línea 3 [10.5 min]
+   - Línea 3: Félix U. Gómez → Hospital Metropolitano (5 estaciones) [9.0 min]
+   Total: 50.5 min | transbordos: 1 | paradas: 18 | 17.53 km en línea recta | nodos expandidos: 30
+
+Sendero -> Exposición
+   - Espera media del tren de la Línea 2 en Sendero [5.0 min]
+   - Línea 2: Sendero → Cuauhtémoc (8 estaciones) [15.0 min]
+   - Transbordo en Cuauhtémoc: de la Línea 2 a la Línea 1 [8.0 min]
+   - Línea 1: Cuauhtémoc → Exposición (7 estaciones) [14.0 min]
+   Total: 42.0 min | transbordos: 1 | paradas: 15 | 16.74 km en línea recta | nodos expandidos: 24
+
+Hospital -> Santa Lucía
+   - Espera media del tren de la Línea 1 en Hospital [5.0 min]
+   - Línea 1: Hospital → Félix U. Gómez (5 estaciones) [10.0 min]
+   - Transbordo en Félix U. Gómez: de la Línea 1 a la Línea 3 [10.5 min]
+   - Línea 3: Félix U. Gómez → Santa Lucía (2 estaciones) [3.0 min]
+   Total: 28.5 min | transbordos: 1 | paradas: 7 | 6.29 km en línea recta | nodos expandidos: 14
+
+Regina -> Los Ángeles
+   - Espera media del tren de la Línea 2 en Regina [5.0 min]
+   - Línea 2: Regina → General I. Zaragoza (6 estaciones) [9.0 min]
+   - Transbordo en General I. Zaragoza: de la Línea 2 a la Línea 3 [10.5 min]
+   - Línea 3: General I. Zaragoza → Los Ángeles (7 estaciones) [12.0 min]
+   Total: 36.5 min | transbordos: 1 | paradas: 13 | 10.90 km en línea recta | nodos expandidos: 29
+
+Regina -> Los Ángeles  {'hora_salida': 720}
+   - Espera media del tren de la Línea 2 en Regina [7.5 min]
+   - Línea 2: Regina → General I. Zaragoza (6 estaciones) [9.0 min]
+   - Transbordo en General I. Zaragoza: de la Línea 2 a la Línea 3 [10.5 min]
+   - Línea 3: General I. Zaragoza → Los Ángeles (7 estaciones) [12.0 min]
+   Total: 39.0 min | transbordos: 1 | paradas: 13 | 10.90 km en línea recta | nodos expandidos: 25
+
+Mitras -> Padre Mier  {'movilidad_reducida': True}
+   - Espera media del tren de la Línea 1 en Mitras [5.0 min]
+   - Línea 1: Mitras → Cuauhtémoc (5 estaciones) [10.0 min]
+   - Transbordo en Cuauhtémoc: de la Línea 1 a la Línea 2 [11.0 min]
+   - Línea 2: Cuauhtémoc → Padre Mier (3 estaciones) [4.0 min]
+   Total: 30.0 min | transbordos: 1 | paradas: 8 | 6.51 km en línea recta | nodos expandidos: 14
+
+Del Golfo -> General I. Zaragoza
+   - Espera media del tren de la Línea 1 en Del Golfo [5.0 min]
+   - Línea 1: Del Golfo → Cuauhtémoc (1 estación) [2.0 min]
+   - Transbordo en Cuauhtémoc: de la Línea 1 a la Línea 2 [8.0 min]
+   - Línea 2: Cuauhtémoc → General I. Zaragoza (4 estaciones) [6.0 min]
+   Total: 21.0 min | transbordos: 1 | paradas: 5 | 3.66 km en línea recta | nodos expandidos: 13
+
+Del Golfo -> General I. Zaragoza  {'hora_salida': 720}
+   - Espera media del tren de la Línea 1 en Del Golfo [7.5 min]
+   - Línea 1: Del Golfo → Félix U. Gómez (1 estación) [2.0 min]
+   - Transbordo en Félix U. Gómez: de la Línea 1 a la Línea 3 [10.5 min]
+   - Línea 3: Félix U. Gómez → General I. Zaragoza (3 estaciones) [5.0 min]
+   Total: 25.0 min | transbordos: 1 | paradas: 4 | 3.63 km en línea recta | nodos expandidos: 15
+
+Sendero -> Exposición  {'cerradas': {'Cuauhtémoc'}}
+   - Espera media del tren de la Línea 2 en Sendero [5.0 min]
+   - Línea 2: Sendero → General I. Zaragoza (12 estaciones) [21.0 min]
+   - Transbordo en General I. Zaragoza: de la Línea 2 a la Línea 3 [10.5 min]
+   - Línea 3: General I. Zaragoza → Félix U. Gómez (3 estaciones) [5.0 min]
+   - Transbordo en Félix U. Gómez: de la Línea 3 a la Línea 1 [8.0 min]
+   - Línea 1: Félix U. Gómez → Exposición (5 estaciones) [10.0 min]
+   Total: 59.5 min | transbordos: 2 | paradas: 20 | 19.99 km en línea recta | nodos expandidos: 28
+
+Alfonso Reyes -> Regina  {'cerradas': {'Cuauhtémoc'}}
+   - Espera media del tren de la Línea 1 en Alfonso Reyes [5.0 min]
+   - Línea 1: Alfonso Reyes → Félix U. Gómez (8 estaciones) [16.0 min]
+   - Transbordo en Félix U. Gómez: de la Línea 1 a la Línea 3 [10.5 min]
+   - Línea 3: Félix U. Gómez → General I. Zaragoza (3 estaciones) [5.0 min]
+   - Transbordo en General I. Zaragoza: de la Línea 3 a la Línea 2 [8.0 min]
+   - Línea 2: General I. Zaragoza → Regina (6 estaciones) [9.0 min]
+   Total: 53.5 min | transbordos: 2 | paradas: 17 | 15.33 km en línea recta | nodos expandidos: 35
+
+=== 5) PAREJAS EN LAS QUE CAMBIA LA RUTA ELEGIDA RESPECTO A LA SALIDA DE LAS 08:00 ===
+[salida 12:00] parejas con ruta distinta: 4
+[movilidad reducida] parejas con ruta distinta: 0
+[Cuauhtémoc cerrada] parejas con ruta distinta: 420
+
+RESULTADO GLOBAL: TODAS LAS PRUEBAS CORRECTAS

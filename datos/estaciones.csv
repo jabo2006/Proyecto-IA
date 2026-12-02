@@ -1,0 +1,39 @@
+estacion,latitud,longitud,municipio,lineas,subterranea
+Talleres,25.75916667,-100.3683333,Monterrey,1,no
+San Bernabé,25.74833333,-100.3613889,Monterrey,1,no
+Unidad Modelo,25.74166667,-100.3547222,Monterrey,1,no
+Aztlán,25.73194444,-100.3472222,Monterrey,1,no
+Penitenciaría,25.72305556,-100.3425,Monterrey,1,no
+Alfonso Reyes,25.71583333,-100.3422222,Monterrey,1,no
+Mitras,25.70555556,-100.3422222,Monterrey,1,no
+Simón Bolívar,25.69861111,-100.3430556,Monterrey,1,no
+Hospital,25.69166667,-100.3438889,Monterrey,1,no
+Edison,25.68666667,-100.3336111,Monterrey,1,no
+Central,25.68694444,-100.3241667,Monterrey,1,no
+Cuauhtémoc,25.68611111,-100.3166667,Monterrey,1-2,si
+Del Golfo,25.68472222,-100.3063889,Monterrey,1,no
+Félix U. Gómez,25.68388889,-100.2966667,Monterrey,1-3,no
+Parque Fundidora,25.68361111,-100.2880556,Monterrey,1,no
+Y Griega,25.68305556,-100.2794444,Monterrey,1,no
+Eloy Cavazos,25.68,-100.2638889,Guadalupe,1,no
+Lerdo de Tejada,25.67972222,-100.2522222,Guadalupe,1,no
+Exposición,25.67944444,-100.2452778,Guadalupe,1,no
+Sendero,25.76861111,-100.2927778,General Escobedo,2,no
+Santiago Tapia,25.75916667,-100.2955556,Monterrey,2,no
+San Nicolás,25.7525,-100.2977778,San Nicolás de los Garza,2,no
+Anáhuac,25.73944444,-100.3025,San Nicolás de los Garza,2,no
+Universidad,25.72416667,-100.3080556,San Nicolás de los Garza,2,no
+Niños Héroes,25.71694444,-100.3108333,Monterrey,2,no
+Regina,25.70805556,-100.3138889,Monterrey,2,si
+General Anaya,25.69666667,-100.3166667,Monterrey,2,si
+Alameda,25.67694444,-100.3180556,Monterrey,2,si
+Fundadores,25.67222222,-100.3186111,Monterrey,2,si
+Padre Mier,25.66861111,-100.3152778,Monterrey,2,si
+General I. Zaragoza,25.6675,-100.31,Monterrey,2-3,si
+Santa Lucía,25.67138889,-100.2983333,Monterrey,3,no
+Colonia Obrera,25.67666667,-100.2977778,Monterrey,3,no
+Metalúrgicos,25.68972222,-100.2958333,Monterrey,3,no
+Colonia Moderna,25.70027778,-100.2925,Monterrey,3,no
+Ruiz Cortines,25.705,-100.2869444,Monterrey,3,no
+Los Ángeles,25.70861111,-100.2836111,Monterrey,3,no
+Hospital Metropolitano,25.71361111,-100.2733333,San Nicolás de los Garza,3,no

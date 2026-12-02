@@ -1,0 +1,6 @@
+# Entorno virtual de Python (cada uno se lo crea con requirements.txt)
+.venv/
+
+# Ficheros que Python genera solo al ejecutar
+__pycache__/
+*.pyc

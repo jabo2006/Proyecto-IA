@@ -1,0 +1,39 @@
+linea,desde,hasta,minutos
+1,Talleres,San Bernabé,2
+1,San Bernabé,Unidad Modelo,2
+1,Unidad Modelo,Aztlán,2
+1,Aztlán,Penitenciaría,2
+1,Penitenciaría,Alfonso Reyes,2
+1,Alfonso Reyes,Mitras,2
+1,Mitras,Simón Bolívar,2
+1,Simón Bolívar,Hospital,2
+1,Hospital,Edison,2
+1,Edison,Central,2
+1,Central,Cuauhtémoc,2
+1,Cuauhtémoc,Del Golfo,2
+1,Del Golfo,Félix U. Gómez,2
+1,Félix U. Gómez,Parque Fundidora,2
+1,Parque Fundidora,Y Griega,2
+1,Y Griega,Eloy Cavazos,2
+1,Eloy Cavazos,Lerdo de Tejada,2
+1,Lerdo de Tejada,Exposición,2
+2,Sendero,Santiago Tapia,1
+2,Santiago Tapia,San Nicolás,2
+2,San Nicolás,Anáhuac,2
+2,Anáhuac,Universidad,3
+2,Universidad,Niños Héroes,2
+2,Niños Héroes,Regina,2
+2,Regina,General Anaya,1
+2,General Anaya,Cuauhtémoc,2
+2,Cuauhtémoc,Alameda,2
+2,Alameda,Fundadores,1
+2,Fundadores,Padre Mier,1
+2,Padre Mier,General I. Zaragoza,2
+3,General I. Zaragoza,Santa Lucía,2
+3,Santa Lucía,Colonia Obrera,1
+3,Colonia Obrera,Félix U. Gómez,2
+3,Félix U. Gómez,Metalúrgicos,2
+3,Metalúrgicos,Colonia Moderna,2
+3,Colonia Moderna,Ruiz Cortines,1
+3,Ruiz Cortines,Los Ángeles,2
+3,Los Ángeles,Hospital Metropolitano,2
